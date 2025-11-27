@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo001"
+    android:padding="24dp"
+    tools:context=".controller.MainActivity">
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="201dp"
+        android:layout_height="207dp"
+        android:layout_marginTop="48dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="@string/main04"
+        android:src="@drawable/moviflex"
+        app:layout_constraintBottom_toTopOf="@id/appNameTextView"
+        android:animation="@anim/fade_in"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/appNameTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/main01"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:letterSpacing="0.02"
+        android:animation="@anim/slide_up_fade"
+        app:layout_constraintTop_toBottomOf="@id/logoImageView"
+        app:layout_constraintBottom_toTopOf="@id/infoTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/infoTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/main02"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:lineSpacingExtra="6dp"
+        android:alpha="0.9"
+        android:animation="@anim/slide_up_fade"
+        app:layout_constraintTop_toBottomOf="@id/appNameTextView"
+        app:layout_constraintBottom_toTopOf="@id/followButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_max="400dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="32dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/followButton"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:onClick="irBienvenido"
+        android:text="@string/main03"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"
+        app:elevation="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_max="400dp"
+        android:layout_marginBottom="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

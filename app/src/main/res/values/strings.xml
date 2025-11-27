@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Moviflexx</string>
+
+    <string name="main01">Moviflexs</string>
+    <string name="main02">  Bienvenido a nuestra aplicación. Aquí encontrarás toda la información que necesitas para empezar a usarla y disfrutar de sus funciones.</string>
+    <string name="main03">Seguir</string>
+    <string name="main04">img</string>
+
+        <string name="choose_role_title">¡Bienvenido!</string>
+        <string name="choose_role_subtitle">¿Cómo quieres usar la aplicación?</string>
+        <string name="choose_role_client_title">Soy Cliente</string>
+        <string name="choose_role_client_desc">Icono de cliente</string>
+        <string name="choose_role_client_info">Busca y reserva viajes compartidos de forma rápida y segura.</string>
+        <string name="choose_role_client_button">Registrarme como Cliente</string>
+        <string name="choose_role_driver_title">Soy Conductor</string>
+        <string name="choose_role_driver_desc">Icono de conductor</string>
+        <string name="choose_role_driver_info">Publica tus rutas disponibles y gana dinero por compartir tu viaje.</string>
+        <string name="choose_role_driver_button">Registrarme como Conductor</string>
+        <string name="choose_role_link_login">¿Ya tienes una cuenta? Inicia Sesión</string>
+
+
+    <string name="moviflex_logo_description">Logo de la aplicación Moviflex</string>
+    <string name="moviflex_welcome_title">¡Bienvenido a Moviflex!</string>
+    <string name="moviflex_app_summary">Conectamos personas con el mismo destino. Viaja fácil, sostenible y en comunidad.</string>
+    <string name="moviflex_start_travel">¡Empezar a Viajar!</string>
+    <string name="feature_one">🚗 Comparte viajes y reduce costos</string>
+    <string name="feature_two">🌿 Viajes sostenibles en comunidad</string>
+    <string name="feature_three">📍 Publica rutas como conductor o pasajero</string>
+    <string name="moviflex_start_travel_label">¡Empezar a Viajar!</string>
+
+
+        <string name="register_title">Crear cuenta</string>
+        <string name="register_nombres">Nombres completos</string>
+        <string name="register_phone">Número de teléfono</string>
+        <string name="register_email">Correo electrónico</string>
+        <string name="register_password">Contraseña</string>
+        <string name="register_confirm_password">Confirmar contraseña</string>
+        <string name="register_terms">Acepto los términos y condiciones</string>
+        <string name="register_button">Registrar</string>
+        <string name="register_go_login">¿Ya tienes cuenta? Iniciar sesión</string>
+
+
+
+</resources>

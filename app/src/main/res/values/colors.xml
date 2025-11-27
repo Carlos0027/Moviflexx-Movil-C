@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_light">#F0F2F5</color>
+    <color name="colorPrimary">#007BFF</color>
+    <color name="design_default_color_primary_dark">#0056B3</color>
+    <color name="error_color">#D32F2F</color>
+    <color name="design_default_color_primary">#007BFF</color>
+    <color name="gray_dark">#505050</color>
+    <color name="gray_light">#BDBDBD</color>
+</resources>
